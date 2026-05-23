@@ -1,77 +1,54 @@
 # ✦ LAUREN MIRAGE
 
-## 🎧 Music Collective
+## 🎧 Музыкальный коллектив
 
 ---
 
-## 🌐 ENGLISH VERSION
+## 🌐 ССЫЛКИ
 
-**Lauren Mirage** is a music collective primarily focused on creating original works in the **trap** and **supertrap** genres.
-
-The project also explores a wide range of multi-genre sounds, blending modern musical trends with atmospheric elements and a distinctive artistic identity.
-
-Lauren Mirage aims to build its own creative universe, where each release delivers a specific aesthetic, mood, and emotional identity.
-
-Each track is not just a composition, but a **sonic environment** — designed to evoke atmosphere, emotion, and visual imagination.
+### ★ ОФИЦИАЛЬНЫЙ САЙТ
+# https://laurenmirage.vercel.app/
 
 ---
 
-### 🌌 Creative Direction
+### ★ GENIUS — СОСТАВ И ОБЪЕДИНЕНИЕ
+# https://genius.com/Genius-rsc-creative-associations-lauren-mirage-annotated
 
-- trap / supertrap foundation  
-- experimental multi-genre sound design  
-- atmospheric and cinematic textures  
-- dark, emotional, immersive soundscapes  
-- release-based identity system  
+![Lauren Mirage](https://cdn.discordapp.com/attachments/865499705634586656/1507841869852311672/image.png)
 
 ---
 
-### 🔮 Vision
+## ✦ О ПРОЕКТЕ
 
-The goal of Lauren Mirage is to establish a recognizable artistic world where:
+**Lauren Mirage** — музыкальный коллектив, ориентированный на создание оригинальных работ в жанрах **trap** и **supertrap**.
 
-- every release carries its own identity  
-- sound becomes emotional storytelling  
-- aesthetics are as important as music itself  
-- each project expands a larger creative universe  
+Проект также исследует широкий спектр мультижанрового звучания, объединяя современные музыкальные тенденции с атмосферными элементами и уникальной художественной идентичностью.
 
----
-
-### 🚀 Explore
-
-To learn more about Lauren Mirage, explore releases, and discover the project in greater detail, click the button below.
-
-> **[ Explore Releases ]**
+Каждый релиз — это не просто трек, а **звуковая среда**, формирующая настроение, атмосферу и визуальное восприятие.
 
 ---
 
-## 🇷🇺 РУССКАЯ ВЕРСИЯ
+## ▸ ТВОРЧЕСКОЕ НАПРАВЛЕНИЕ
 
-**Lauren Mirage** — это музыкальный коллектив, ориентированный в первую очередь на создание оригинальных работ в жанрах **trap** и **supertrap**.
-
-Проект также исследует широкий спектр мультижанрового звучания, объединяя современные музыкальные тенденции с атмосферными элементами и уникальным художественным стилем.
-
-Lauren Mirage стремится построить собственное творческое пространство, в котором каждый релиз имеет свою эстетику, настроение и эмоциональную идентичность.
-
-Каждый трек — это не просто композиция, а **звуковая среда**, создающая атмосферу и визуальное восприятие.
-
----
-
-### 🌌 Творческое направление
-
-- основа: trap / supertrap  
+- trap / supertrap как основа  
 - экспериментальный мультижанровый саунд-дизайн  
 - атмосферные и кинематографичные текстуры  
-- тёмные, эмоциональные и иммерсивные звуковые пространства  
+- тёмная и иммерсивная эстетика  
 - система идентичности через релизы  
 
 ---
 
-### 🔮 Видение
+## ▸ ВИДЕНИЕ
 
-Цель Lauren Mirage — создать узнаваемую художественную вселенную, где:
+Проект строит собственную художественную вселенную, где:
 
-- каждый релиз имеет собственную идентичность  
+- каждый релиз имеет уникальную идентичность  
 - звук становится эмоциональным повествованием  
-- эстетика так же важна, как и музыка  
-- каждый проект расширяет общую креативную вселенную  
+- музыка и эстетика работают как единое целое  
+- формируется расширяющаяся креативная история  
+
+---
+
+## ▸ ИССЛЕДОВАТЬ
+
+Чтобы узнать больше о Lauren Mirage, изучить релизы и глубже погрузиться в проект — используйте ссылки выше.
